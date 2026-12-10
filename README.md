@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Santiago 👋
 
-<!--
-**SantiRob/SantiRob** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer focused on reliable backend systems: architecture, testing, security, and data that doesn't get lost.
 
-Here are some ideas to get you started:
+- 🔧 Python (FastAPI, Django), TypeScript (Next.js), Java
+- 🗄️ PostgreSQL, SQL Server, Redis
+- 🚀 Docker, GitHub Actions, Azure, AWS
+- 🎓 B.Sc. Software Engineering at Jala University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Highlights**
+- Archived 67.5 GB of legacy records with zero data loss
+- Built a platform with 1,100+ automated tests
+- Automated updates for 10,000+ devices
+
+🌐 [srobayo.com](https://srobayo.com) · 💼 [LinkedIn](https://linkedin.com/in/srobayo)
